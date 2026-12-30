@@ -5,9 +5,9 @@ description: Ati Dev's AAA 6-Layer Game Lookdev, Real-Time 3D & Showcase Playboo
 
 # `/gamedevati` — AAA 6-Layer Game Development & Lookdev Playbook (`@ati_dev_ig`)
 
-Use this skill for **BOTH**:
-- **Mode A — Real Playable Games** (Unity URP/HDRP, Godot 4, Three.js WebGL/WebGPU, Blender -> `.glb` / `.fbx` asset pipeline)
-- **Mode B — 6-Layer Lookdev Showcase Reels** ("Aynı kod, sadece 6 grafik katmanı" progression videos)
+Use this skill in **two strictly separated modes**:
+- **Mode A — Real Playable Games** (Unity URP/HDRP, Godot 4, Three.js WebGL/WebGPU, Blender -> `.glb` / `.fbx` asset pipeline). **IMPORTANT:** When working in Mode A (building a game or 3D scene), **IGNORE Mode B completely** — NEVER run VoxCPM2, NEVER create video outros, subtitles, or social media overlays!
+- **Mode B — 6-Layer Lookdev Showcase Reels** ("Aynı kod, sadece 6 grafik katmanı" progression videos — activated ONLY when the user explicitly asks to make a video/reel).
 
 ---
 
