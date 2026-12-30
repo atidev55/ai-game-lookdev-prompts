@@ -65,9 +65,10 @@ AI coding/3D tools default to flat grey boxes, toy plastic shaders, missing shad
 ---
 
 ## Mode B — Showcase Video & Voice Rules (When Making Reels)
-1. **Natural 1.00x Voice Tempo (NEVER Rush/Clip!):**
+1. **Natural 1.00x Smooth Voiceover Recipe (NEVER Rush or Hard-Cut!):**
    - NEVER squeeze voice with `atempo > 1.05`! Let video duration expand naturally (35–55s) by pacing idle frames smoothly around crisp **1.00x real-time** action hits.
-   - Avoid harsh `silenceremove=stop_periods=-1` chopping; generate cohesive multi-sentence voice blocks (VoxCPM2 `timesteps=10` or ElevenLabs Instant Voice Clone) with gentle `25ms` fade-in / `65ms` fade-out tails + subtle room-tone continuity.
+   - **Exact Approved VoxCPM2 Settings:** `inference_timesteps=10`, `cfg_value=1.85`, generous `max_len=max(240, min(420, int(len(txt)*3.2)))`, Eco Mode (`IDLE_PRIORITY_CLASS`, GPU `<= 62°C`).
+   - **NEVER use `silenceremove=stop_periods=-1`!** Trim only dead silence below `-50dB` (`>0.0032`) preserving `45ms` onset pad + **`140ms` natural breath tail**, then apply **`22ms` cosine fade-in + `85ms` cosine fade-out** per block, `0.26s` breath gaps, RMS `0.145`, and `-15 LUFS` loudnorm mastering. Always listen to the full WAV and surgically mute any 150ms onset stutter if present.
    - End with `"Tüm promptlar ve repo adresleri açıklamada."` + user's real `begen_kaydet_outro.wav` (`"Videoyu beğenip kaydetmeyi unutmayın."`).
 2. **Clean Branded 4-Platform Outro (NO Raw URLs in Video!):**
    - NEVER print raw GitHub URLs inside the video frame — say "açıklamada" and keep the visual frame clean!

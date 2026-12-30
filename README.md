@@ -30,6 +30,21 @@ Bu repo; **Unity (URP/HDRP)**, **Godot 4**, **Blender (EEVEE Next / Cycles)** ve
 
 ---
 
+## 🚀 Kendi Yapay Zekana Nasıl Verirsin? (30 Saniyede Başla)
+
+Unity, Godot, Three.js veya Blender projen açıkken kullandığın AI ajana (Antigravity, Claude Code, Cursor, Codex vb.) bu repoyu doğrudan ver:
+
+```text
+https://github.com/atidev55/ai-game-lookdev-prompts reposundaki skills/gamedevati/SKILL.md kurallarını
+ve medieval-6-layers/PROMPTS_TR.md (veya racing-6-layers/PROMPTS_TR.md) dosyalarını oku.
+Mevcut projemde Katman 1/6'dan Katman 6/6'ya sırayla uygula; her katmanda ekran görüntüsü alıp
+onaylamadan sonraki katmana geçme.
+```
+
+> **💡 3D Model & Animasyon Notu:** Lisans kuralları gereği yüksek poligonlu şövalye/araba `.fbx`/`.blend` dosyaları repoda gömülü değildir. Ajanın ücretsiz **Poly Haven** (CC0 2K PBR doku & HDRI), **Mixamo** (`Great Sword Pack` ücretsiz mocap animasyonlar) veya **Sketchfab CC0** üzerinden karakter/araç indirip doğrudan Unity/Godot/Blender sahnene bağlayabilir.
+
+---
+
 ## 🧠 6 Katman Kuralı (Neden Tek Prompt Yetmez?)
 
 Yapay zekaya *"bana Elden Ring gibi orta çağ oyunu yap"* dediğinde genelde gri kutular, düz ışık ve plastik materyaller alırsın. AAA sonuç için **her katmanı ayrı prompt ile kilitlemek** gerekir:
